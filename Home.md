@@ -6,7 +6,7 @@ Welcome to the 1800-TermProject wiki!
 Setting up on Windows:
 
 Clone this repository to a folder on your local hard drive
-*** npm install i
+    npm install i
 
 
 
