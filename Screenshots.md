@@ -1,13 +1,13 @@
 ## Landing page
-<placeholder for img>
+-placeholder for image
 ## Sign up page
-<placeholder for img>
+-placeholder for image
 ### Home page
-<placeholder for img>
+-placeholder for image
 
 
-## Adding List of reminders
-<placeholder for img>
+## Adding List of reminders 
+-placeholder for image
 ### Adding an individual reminder
 
-<placeholder for img>
+-placeholder for image
