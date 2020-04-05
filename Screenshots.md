@@ -6,7 +6,7 @@
 -placeholder for image
 
 
-## Adding List of reminders 
+## Adding to list of reminders 
 -placeholder for image
 ### Adding an individual reminder
 
