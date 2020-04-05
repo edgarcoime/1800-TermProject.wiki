@@ -1,10 +1,10 @@
 **Project Dependencies**
-To install each of the individual dependencies onto your local server, either type in a terminal of the project folder.
-
+To install each of the individual dependencies onto your local server please type in a terminal of the project folder.
 >> npm install "name of dependency all in lower case" 
-or 
->> npm install i 
+_eg. "npm install axios" _
 
+or to install all the dependencies that we have required type: 
+>> "npm install i" into the terminal
 
 1. [Axios](https://www.npmjs.com/package/axios)
 
