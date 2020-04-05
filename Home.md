@@ -5,8 +5,8 @@
 ## Setting up on Windows:
 <br> Clone this repository to a folder on your local hard drive
     <li><code>npm install i</code></li>
-
-    
+<br>
+   
 
 
 
