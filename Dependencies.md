@@ -1,7 +1,7 @@
 ## **Project Dependencies**
-To install each of the individual dependencies below which you currently don't have please type in a terminal of the project folder.
-npm install "name of dependency all in lower case" 
-_eg. <code>npm install axios</code>
+To install each of the individual dependencies below which you currently don't have please type in a terminal of the project folder.<br>
+npm install "name of dependency all in lower case" <br>
+eg. <code>npm install axios</code>
 
 or to install all the dependencies that we have required: 
 <code>npm install i</code>
