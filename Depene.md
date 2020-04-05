@@ -1,0 +1,28 @@
+**Project Dependencies**
+To install each of the individual dependencies onto your local server, either type in a terminal of the project folder.
+
+>> npm install "name of dependency all in lower case" 
+or 
+>> npm install i 
+
+
+1. [Axios](https://www.npmjs.com/package/axios)
+
+2. [Body-parser](https://www.npmjs.com/package/body-parser)
+
+3. [EJS](https://www.npmjs.com/package/ejs)
+
+4. [Express](https://www.npmjs.com/package/express)
+
+5. [Express-session](https://www.npmjs.com/package/express-session)
+
+6. [Mongoose](https://www.npmjs.com/package/mongoose)
+
+7. [Passport](https://www.npmjs.com/package/passport)
+
+8. [Passport-local](https://www.npmjs.com/package/passport-local)
+
+9. [Passport-local-mongoose](https://www.npmjs.com/package/passport-local-mongoose)
+
+
+
