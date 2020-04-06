@@ -9,21 +9,21 @@ or to install all the dependencies that we have required:
 ### 1. [Axios](https://www.npmjs.com/package/axios)
 
 
-2. [Body-parser](https://www.npmjs.com/package/body-parser)
+### 2. [Body-parser](https://www.npmjs.com/package/body-parser)
 
-3. [EJS](https://www.npmjs.com/package/ejs)
+### 3. [EJS](https://www.npmjs.com/package/ejs)
 
-4. [Express](https://www.npmjs.com/package/express)
+### 4. [Express](https://www.npmjs.com/package/express)
 
-5. [Express-session](https://www.npmjs.com/package/express-session)
+### 5. [Express-session](https://www.npmjs.com/package/express-session)
 
-6. [Mongoose](https://www.npmjs.com/package/mongoose)
+### 6. [Mongoose](https://www.npmjs.com/package/mongoose)
 
-7. [Passport](https://www.npmjs.com/package/passport)
+### 7. [Passport](https://www.npmjs.com/package/passport)
 
-8. [Passport-local](https://www.npmjs.com/package/passport-local)
+### 8. [Passport-local](https://www.npmjs.com/package/passport-local)
 
-9. [Passport-local-mongoose](https://www.npmjs.com/package/passport-local-mongoose)
+### 9. [Passport-local-mongoose](https://www.npmjs.com/package/passport-local-mongoose)
 
 
 
