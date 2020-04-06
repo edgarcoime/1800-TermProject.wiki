@@ -1,10 +1,11 @@
 
 # What is Memento? <Spaceholder for memento bio and purpose>
 
-Memento is a space to organize your schedule on your browser. 
+Memento is a space to organize your schedule on the browser. 
 
 You can check the weather for upcoming tasks. Each task has its own page in case it is a task that can't be completed in one day. There are no notifications, it is a to-do list driven by the intrinsic desire of the user akin to a journal.
 
+***
 
 ## Setting up on Windows:
 
