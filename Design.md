@@ -12,6 +12,13 @@ _A preview of the prototypes for Memento_
 ## Fonts and Schemes
 ![color palette](https://user-images.githubusercontent.com/59626759/78535539-32909e80-77a1-11ea-98ba-e943b08b0b8b.png)
 
+I chose a palette using Adobe Color Wheel.
+
+Dark Blue-Green Color - #499491
+Turquoise = #a3dec9
+Mint Green = #f7fed8
+Yellow = #fbd400
+
 ## Homepage
 
 ## Landing page
