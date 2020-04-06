@@ -39,8 +39,7 @@ All components were assembled using Bootstrap.
 The list page differs from the initial wireframe. 
 
 
-The theme is based on an open source Bootstrap template.
-[Bootstrap Template](https://bbbootstrap.com/snippets/todo-task-list-badges-71324362)
+The theme is based on an open source [Bootstrap Template](https://bbbootstrap.com/snippets/todo-task-list-badges-71324362).
 I added a navbar with the Memento SVG and text as a reoccurring logo. 
 
 When we click the green icon to the left of the reminder, it takes us to a page we can add additional subtasks.
