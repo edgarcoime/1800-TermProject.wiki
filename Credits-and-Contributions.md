@@ -17,7 +17,6 @@ Implemented authentication and the export button of the JSON files.
 
 
 ## Daniel Liu
-**_Project Manager_**
-**_Back-End Developer_**
+**_Project Manager/Back-End Developer_**
 
 Organized essential tasks, documentation and implemented API functionality.
