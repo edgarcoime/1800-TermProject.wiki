@@ -30,3 +30,9 @@ The svg icon for the brand was taken from Font Awesome.
 Our goal was to create a simple user interface. 
 
 A minimalist theme showcases an easy to use, streamlined design.
+
+
+## List page
+
+![list (2)](https://user-images.githubusercontent.com/59626759/78537748-ca43bc00-77a4-11ea-98fb-cf76f13ea65a.png)
+content.com/59626759/78536601-f9f1c480-77a2-11ea-9c01-c7ffc5077898.png)
