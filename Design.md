@@ -6,5 +6,3 @@
 
 ### Landing page
 
-
-#
