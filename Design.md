@@ -18,9 +18,9 @@ I chose a palette using Adobe Color Wheel.
 * Mint Green = #f7fed8
 * Yellow = #fbd400
 
-The font is from the Google API family, "Poppins".
+The font used is from the Google API family, "Poppins".
 
-The svg icon for the brand was taken from Font Awesome.
+The SVG icon for the brand was taken from Font Awesome.
 
 
 
@@ -30,9 +30,17 @@ The svg icon for the brand was taken from Font Awesome.
 Our goal was to create a simple user interface. 
 
 A minimalist theme showcases an easy to use, streamlined design.
-
+All components were assembled using Bootstrap.
 
 ## List page
 
 ![list (2)](https://user-images.githubusercontent.com/59626759/78537748-ca43bc00-77a4-11ea-98fb-cf76f13ea65a.png)
-content.com/59626759/78536601-f9f1c480-77a2-11ea-9c01-c7ffc5077898.png)
+
+The list page differs from the initial wireframe. 
+
+
+The theme is based on an open source Bootstrap template.
+[Bootstrap Template](https://bbbootstrap.com/snippets/todo-task-list-badges-71324362)
+I added a navbar with the Memento SVG and text as a reoccurring logo. 
+
+When we click the green icon to the left of the reminder, it takes us to a page we can add additional subtasks.
