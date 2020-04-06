@@ -18,7 +18,6 @@ I chose a palette using Adobe Color Wheel.
 * Mint Green = #f7fed8
 * Yellow = #fbd400
 
-## Homepage
 
 ## Landing page
-
+![landing page](https://paste.pics/f7607b36397c519cf96860f80a156b35)
