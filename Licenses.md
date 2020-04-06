@@ -1,3 +1,9 @@
+## EJS:
+Apache License
+Version 2.0, January 2004
+http://www.apache.org/licenses/
+
+
 ## Bootstrap:
 The MIT License (MIT)
 Copyright (c) 2011-2018 Twitter, Inc.
