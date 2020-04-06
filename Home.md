@@ -10,8 +10,9 @@ You can check the weather for upcoming tasks. Each task has its own page in case
 ## Setting up on Windows:
 
 1. Clone this repository to a folder on your local hard drive
-2. Initialize the application on your local host.
+2. Initialize the application on your local host through Node.
 > <code>npm install i</code>
+
 > <code>node app.js</code>
 3. Enter localhost:3001 on your browser.
    
