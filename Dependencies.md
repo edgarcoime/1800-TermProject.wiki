@@ -6,7 +6,8 @@ eg. <code>npm install axios</code>
 or to install all the dependencies that we have required: 
 <code>npm install i</code>
 
-1. [Axios](https://www.npmjs.com/package/axios)
+### 1. [Axios](https://www.npmjs.com/package/axios)
+
 
 2. [Body-parser](https://www.npmjs.com/package/body-parser)
 
