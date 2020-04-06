@@ -7,9 +7,12 @@ or to install all the dependencies that we have required:
 <code>npm install i</code>
 
 ### 1. [Axios](https://www.npmjs.com/package/axios)
-
+#### Promise based HTTP client for the browser and node.js
+* used to get API responses in this project.
+Alternatively, can be replaced with node-fetch with await async instead. 
 
 ### 2. [Body-parser](https://www.npmjs.com/package/body-parser)
+* 
 
 ### 3. [EJS](https://www.npmjs.com/package/ejs)
 
