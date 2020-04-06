@@ -16,10 +16,5 @@ You can check the weather for upcoming tasks. Each task has its own page in case
 3. Enter localhost:3001 on your browser.
    
 
-Usage:
-
-
-
-Requirements:
 
 
