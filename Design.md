@@ -21,3 +21,5 @@ I chose a palette using Adobe Color Wheel.
 
 ## Landing page
 ![log-in (2)](https://user-images.githubusercontent.com/59626759/78536601-f9f1c480-77a2-11ea-9c01-c7ffc5077898.png)
+
+Our goal was to create a simple user interface. A minimalist theme showcases an easy to use, streamlined design.
