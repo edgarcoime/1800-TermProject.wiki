@@ -1,23 +1,23 @@
 ## Edgar Coime
-_Front-End Developer/Back-End Developer_
+**_Front-End Developer/Back-End Developer_**
 
 Implemented logic for Memento using MongoDB, EJS and Node
 
 
 ## Kat 
-_Web Designer_
+**_Web Designer_**
 
 Created prototypes, implemented HTML/CSS and documentation.
 
 
 ## George Yang
-_Back-End Developer_
+**_Back-End Developer_**
 
 Implemented authentication and the export button of the JSON files.
 
 
 ## Daniel Liu
-_Project Manager_
-_Back-End Developer_
+**_Project Manager_**
+**_Back-End Developer_**
 
 Organized essential tasks, documentation and implemented API functionality.
