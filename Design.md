@@ -20,4 +20,4 @@ I chose a palette using Adobe Color Wheel.
 
 
 ## Landing page
-![landing page](https://paste.pics/f7607b36397c519cf96860f80a156b35)
+![log-in](https://user-images.githubusercontent.com/59626759/78536320-83ed5d80-77a2-11ea-9214-d215adbdd2a5.png)
