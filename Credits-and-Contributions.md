@@ -1,5 +1,5 @@
 ## Edgar Coime
-**_Front-End Developer/Back-End Developer_**
+**_Tech-Lead/Front-End Developer/Back-End Developer_**
 
 Implemented logic for Memento using MongoDB, EJS and Node
 
