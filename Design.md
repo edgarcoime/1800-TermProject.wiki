@@ -1,3 +1,5 @@
+_Web Designer: Kat Olaguer_
+
 ## Figma Wireframes
 
 [Memento's Initial Wireframes](https://www.figma.com/file/AdHO0ZOpwq09P041b48v38/Log-in-Page?node-id=0%3A1)
@@ -8,7 +10,7 @@ _A preview of the prototypes for Memento_
 
 
 ## Fonts and Schemes
-![](https://www.figma.com/file/AdHO0ZOpwq09P041b48v38/Log-in-Page?node-id=11%3A6)
+![color palette](https://user-images.githubusercontent.com/59626759/78535539-32909e80-77a1-11ea-98ba-e943b08b0b8b.png)
 
 ## Homepage
 
