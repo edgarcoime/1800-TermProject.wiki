@@ -20,7 +20,7 @@ I chose a palette using Adobe Color Wheel.
 
 The font used is from the Google API family, "Poppins".
 
-The SVG icon for the brand was taken from Font Awesome.
+All icons and SVGs were taken from Font Awesome.
 
 
 
