@@ -3,7 +3,7 @@
 
 ## Fonts and Schemes
 
-### Homepage
+## Homepage
 
-### Landing page
+## Landing page
 
