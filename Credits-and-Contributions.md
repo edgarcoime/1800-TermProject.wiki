@@ -4,7 +4,7 @@
 Implemented logic for Memento using MongoDB, EJS and Node
 
 
-## Kat 
+## Kat Olaguer
 **_Web Designer_**
 
 Created prototypes, implemented HTML/CSS and documentation.
