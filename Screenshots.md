@@ -7,7 +7,7 @@
 
 
 ## Adding to list of reminders 
--placeholder for image
+-![Creating your first reminder](https://imgur.com/gyBd95m)
 ### Adding an individual reminder
 
 -placeholder for image
