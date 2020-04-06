@@ -14,7 +14,7 @@ Code — MIT License
 In the Font Awesome Free download, the MIT license applies to all non-font and non-icon files.
 
 
-## 1800- Term Project - MEMENTO 
+## 1800- Term Project - Memento 
 
 MIT License
 
