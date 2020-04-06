@@ -1,6 +1,10 @@
 
 # What is Memento? <Spaceholder for memento bio and purpose>
 
+Memento is a space to organize your schedule on your browser. 
+
+You can check the weather for upcoming tasks. Each task has its own page in case it is a task that can't be completed in one day. There are no notifications, it is a to-do list driven by the intrinsic desire of the user akin to a journal.
+
 
 ## Setting up on Windows:
 
@@ -8,7 +12,7 @@
 2. Initialize the application on your local host.
 > <code>npm install i</code>
 > <code>node app.js</code>
-3. Enter localhost:3001
+3. Enter localhost:3001 on your browser.
    
 
 Usage:
