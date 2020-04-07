@@ -1,4 +1,5 @@
 Currently, the following features are in need of implementation:
+
 Search through reminder list 
 1. We will query the database to find the array using Mongoose.
 2. After that we'd parse through the array to find the keywords based on the input.
