@@ -43,3 +43,11 @@ The theme is based on an open source [Bootstrap Template](https://bbbootstrap.co
 I added a navbar with the Memento SVG and text as a reoccurring logo. 
 
 When we click the green icon to the left of the reminder, it takes us to a page we can add additional subtasks.
+
+## Sub-tasks and the Weather
+
+Every item in the to-do list can be edited with further sub-tasks. 
+
+Each sub-task shows an umbrella or a sun icon depending on if the weather API says it will rain that day.
+
+[![Image from Gyazo](https://i.gyazo.com/326d484d234be649eb35185a2cd6990a.gif)](https://gyazo.com/326d484d234be649eb35185a2cd6990a)
