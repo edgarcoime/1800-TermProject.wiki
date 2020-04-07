@@ -12,3 +12,8 @@ Generate tags for reminders
 Import File
 1. Using the same logic as our Export button in reverse, we will JSON.parse(string). The string will be from an .txt file. 
 2. After parsing, we will insert it into the Mongo DB database using Mongoose (.save)
+
+Custom Weather Location
+1. At the moment, all sub-task's weather is based on the user's first reminder location.
+2. We will store the data into each reminder object through Mongoose.
+3. Every time the page is opened, the Dark Sky API data will be queried and sent to each object.
