@@ -17,3 +17,9 @@ Custom Weather Location
 1. At the moment, all sub-task's weather is based on the user's first reminder location.
 2. We will store the data into each reminder object through Mongoose.
 3. Every time the page is opened, the Dark Sky API data will be queried and sent to each object.
+
+Edit Button
+1. We need an edit button which retrieves user's data using Mongoose database
+2. Insert custom reminder data into an edit reminder modal
+3. Each input would have the existing data which the user will be able to edit.
+4. Upon submission of the edit, the values are saved using Mongoose database.
