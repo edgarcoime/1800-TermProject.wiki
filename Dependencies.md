@@ -31,10 +31,10 @@ Prevents the user from having to log in multiple times at every redirect
 into a database. 
 
 submodules of Passport below for further integration with MongoDB <br>
-### 8. [Passport-local](https://www.npmjs.com/package/passport-local) <br>
+[Passport-local](https://www.npmjs.com/package/passport-local) <br>
 * A strategy for authenticating with a username and password
 
-### 9. [Passport-local-mongoose](https://www.npmjs.com/package/passport-local-mongoose)
+[Passport-local-mongoose](https://www.npmjs.com/package/passport-local-mongoose)
 *  Simplifies building username and password login with Passport.
 
 
