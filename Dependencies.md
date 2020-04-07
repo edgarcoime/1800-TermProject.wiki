@@ -30,7 +30,7 @@ Prevents the user from having to log in multiple times at every redirect
 * Module for authenticating users, as well as hashing and salting the credentials before storing them
 into a database. 
 
-submodules of Passport below for further integration with MongoDB <br>
+#### Submodules of Passport below for further integration with MongoDB <br>
 [Passport-local](https://www.npmjs.com/package/passport-local) <br>
 * A strategy for authenticating with a username and password
 
