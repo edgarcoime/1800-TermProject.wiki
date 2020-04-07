@@ -1,14 +1,14 @@
 Currently, the following features are in need of implementation:
-** Search through reminder list 
+Search through reminder list 
 1. We will query the database to find the array using Mongoose.
 2. After that we'd parse through the array to find the keywords based on the input.
 3. The request will be sent to another route.
 
-** Generate tags for reminders
+Generate tags for reminders
 1. We will go into list.ejs and add a div tag to each reminder 
 2. Use ejs to embed the tag name into each <li> within the sub-list's description
 3. Using a span tag, we will implement an icon to delete the tag which will remove it from the array.
 
-** Import File
+Import File
 1. Using the same logic as our Export button in reverse, we will JSON.parse(string). The string will be from an .txt file. 
 2. After parsing, we will insert it into the Mongo DB database using Mongoose (.save)
