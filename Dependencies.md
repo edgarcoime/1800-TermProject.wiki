@@ -32,7 +32,7 @@ into a database.
 
 #### Submodules of Passport below for further integration with MongoDB <br>
 [Passport-local](https://www.npmjs.com/package/passport-local) <br>
-* A strategy for authenticating with a username and password
+* A strategy for authenticating with a username and password.
 
 [Passport-local-mongoose](https://www.npmjs.com/package/passport-local-mongoose)
 *  Simplifies building username and password login with Passport.
