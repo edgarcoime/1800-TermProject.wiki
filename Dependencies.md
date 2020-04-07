@@ -24,9 +24,11 @@ Alternatively, can be replaced with node-fetch with await async instead.
 Prevents the user from having to log in multiple times at every redirect 
 
 ### 6. [Mongoose](https://www.npmjs.com/package/mongoose)
-* 
+* NoSQL database for managing reminders as well as all the users
 
 ### 7. [Passport](https://www.npmjs.com/package/passport)
+* Module for authenticating users, as well as hashing and salting the credentials before storing them
+into a database. 
 
 ### 8. [Passport-local](https://www.npmjs.com/package/passport-local)
 
