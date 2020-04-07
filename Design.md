@@ -34,7 +34,7 @@ All components were assembled using Bootstrap.
 
 ## List page
 
-![list (2)](https://user-images.githubusercontent.com/59626759/78537748-ca43bc00-77a4-11ea-98fb-cf76f13ea65a.png)
+[![Image from Gyazo](https://i.gyazo.com/852c18de6fe982331fb2f2d4008626f9.png)](https://gyazo.com/852c18de6fe982331fb2f2d4008626f9)
 
 The list page differs from the initial wireframe. 
 
