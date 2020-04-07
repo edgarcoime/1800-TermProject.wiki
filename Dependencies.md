@@ -24,15 +24,15 @@ Alternatively, can be replaced with node-fetch with await async instead.
 Prevents the user from having to log in multiple times at every redirect 
 
 ### 6. [Mongoose](https://www.npmjs.com/package/mongoose)
-* NoSQL database for managing reminders as well as all the users
+* Library to integrate with MongoDB. Used for managing all data pertaining to a user object
 
 ### 7. [Passport](https://www.npmjs.com/package/passport)
 * Module for authenticating users, as well as hashing and salting the credentials before storing them
 into a database. 
 
-### 8. [Passport-local](https://www.npmjs.com/package/passport-local)
-
-### 9. [Passport-local-mongoose](https://www.npmjs.com/package/passport-local-mongoose)
+submodules of Passport below for further integration with MongoDB
+[Passport-local](https://www.npmjs.com/package/passport-local)
+[Passport-local-mongoose](https://www.npmjs.com/package/passport-local-mongoose)
 
 
 
